@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20work-ffb547?style=for-the-badge&labelColor=1a1206" alt="Open to work">
-  <img src="https://img.shields.io/badge/Hackathons-10-ff6f61?style=for-the-badge&labelColor=1a1206" alt="6 hackathons">
+  <img src="https://img.shields.io/badge/Hackathons-10-ff6f61?style=for-the-badge&labelColor=1a1206" alt="10 hackathons">
   <img src="https://img.shields.io/badge/CGPA-3.89-c3b1ff?style=for-the-badge&labelColor=1a1206" alt="CGPA 3.89">
     <img src="https://komarev.com/ghpvc/?username=QURSAM-70179225&style=for-the-badge&color=ffb547&label=Profile+views" alt="Profile views">
 </p>
@@ -41,7 +41,8 @@ focus:      [LLM apps, FastAPI microservices, React, Flutter]
 shipped:    DreamVerse AI  # live on Netlify
 status:     open_to_work   # internships · junior roles · freelance
 hackathons: 10          # Alibaba×Alkhidmat, UOL Hacktoberfest, 10Pearls,
-            #             COLABS, NASTP×MLH, Riphah Computing Cup
+            #             COLABS, NASTP×MLH, Riphah Computing Cup (2nd),
+            #             Infinity Hack (3rd), LUMS CleanTech, PayPal, NASA Space Apps
 fun_fact:   built a whole disaster-response platform solo at a hackathon
 ```
 
@@ -120,7 +121,7 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 ## 🏆 The hackathon trail
 
 <p align="center">
-  <img width="100%" src="assets/hackathon-trail.svg" alt="6 hackathons: Alibaba Cloud AI Hackathon with Alkhidmat Foundation, Hacktoberfest Hack Day at The University of Lahore, Women Tech Quest at 10Pearls, COLABS Hackathon, NASTP × MLH Hackathon, Riphah Computing Cup AI Hackathon">
+  <img width="100%" src="assets/hackathon-trail.svg" alt="10 hackathons: Alibaba Cloud AI Hackathon with Alkhidmat Foundation, Hacktoberfest Hack Day at The University of Lahore, Women Tech Quest at 10Pearls, COLABS Hackathon, NASTP × MLH Hackathon, Riphah Computing Cup AI Hackathon (2nd place), The Infinity Hack 26 (3rd place), LUMS CleanTech Hackathon, PayPal AI Hackathon, NASA Space Apps Challenge">
 </p>
 
 | # | Hackathon | Organised by | What I built |
