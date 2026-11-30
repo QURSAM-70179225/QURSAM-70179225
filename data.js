@@ -29,6 +29,8 @@ const PORTFOLIO = {
     "🥉 3rd Place · The Infinity Hack '26",
     "🛡️ Red-teamed an LLM against prompt injection",
     "💧 Co-Founder · PaaniPulse",
+    "🚀 NASA Space Apps Challenge",
+    "💸 PayPal AI Hackathon",
     "🎓 3.89 CGPA",
     "🏅 Honhaar Merit Scholar",
     "☁️ Alibaba Cloud × Alkhidmat AI Hackathon",
@@ -457,6 +459,10 @@ const PORTFOLIO = {
   ],
 
   achievements: [
+    { icon: "fa-rocket", color: "purple", date: "2026", title: "NASA Space Apps Challenge", org: "Global participant",
+      text: "Took part in the world's largest annual hackathon, building a solution to a NASA open challenge with open data." },
+    { icon: "fa-money-bill-wave", color: "gold", date: "2026", title: "PayPal AI Hackathon", org: "Participant · SplitSync AI",
+      text: "Built SplitSync AI: splits group expenses from chat and receipts, with a Settle-Up agent that settles payments through PayPal." },
     { icon: "fa-trophy", color: "gold", date: "Nov 2026", title: "2nd Place — Riphah Computing Cup AI Hackathon", org: "Riphah International University · 40+ teams",
       text: "Led a two-person team across four AI and data tasks: brief-to-tickets, developer tooling, association rule mining and near-duplicate detection." },
     { icon: "fa-file-alt", color: "cyan", date: "In progress · 2026", title: "Research Paper (IEEE format)", org: "The University of Lahore",
