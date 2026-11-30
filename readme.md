@@ -141,6 +141,51 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 
 ## 🌟 Featured projects
 
+> **⭐ Newest & most important — built for AI safety, startups and hackathon wins**
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🛡️ Injection-Resilient Ticket Generator
+**🥈 2nd place — Riphah Computing Cup (40+ teams)**
+
+An LLM turns client briefs into Jira tickets, but **Python verifies every quote**. I then **red-teamed it against prompt injection** and published the results.
+
+`Python` · `Groq/Llama` · `Red-Teaming`
+
+[📂 Code](https://github.com/QURSAM-70179225/jira-ticket-generating)
+
+</td>
+<td width="33%" valign="top">
+
+### 💧 PaaniPulse — *Co-Founder*
+**Startup · CleanTech Hackathon (LUMS × OGDCL)**
+
+Voice-first smart irrigation that tells solar-pump farmers, each morning, whether to run the pump — with safe remote pump control.
+
+`LLMs` · `Voice` · `GSM/IoT`
+
+</td>
+<td width="33%" valign="top">
+
+### 🗂️ NovaWorks CRM
+**🥉 3rd place — The Infinity Hack '26**
+
+Paste a meeting transcript, get validated projects and tasks with owners, deadlines and estimates. Built in 3 hours.
+
+`React` · `Node.js` · `LLMs`
+
+[📂 Code](https://github.com/QURSAM-70179225/Infinity-Hackathon) · [🚀 Live](https://infinity-hack-plum.vercel.app)
+
+</td>
+</tr>
+</table>
+
+<br>
+
+**More featured work**
+
 <p align="center">
   <a href="https://dreamverseai.netlify.app"><img width="49%" src="assets/p-dreamverse.svg" alt="DreamVerse AI"></a>
   <img width="49%" src="assets/p-safepath.svg" alt="SafePath AI">
@@ -165,9 +210,6 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 
 | Project | What it does |
 |---|---|
-| [LLM Injection-Resilient Ticket Generator](https://github.com/QURSAM-70179225/jira-ticket-generating) | Turns briefs into Jira tickets with Python-verified quotes; red-teamed against prompt injection |
-| PaaniPulse | Voice-first smart irrigation for solar-pump farmers (co-founded) |
-| [NovaWorks CRM](https://github.com/QURSAM-70179225/Infinity-Hackathon) | Turns meeting transcripts into validated projects and tasks (3rd place) |
 | [SplitSync AI](https://github.com/QURSAM-70179225/split-sync-ai) | Splits group expenses from chat and receipts, settles via PayPal |
 | [Prompt Engineering Showcase](https://github.com/QURSAM-70179225/prompt-engineering-showcase) | Zero-shot, few-shot and chain-of-thought prompts across 10 use cases |
 | [AI Story & Content Generator](https://github.com/QURSAM-70179225/TechNova-ai-story-generator) | Turns LLM output into stories, blogs and poems |
