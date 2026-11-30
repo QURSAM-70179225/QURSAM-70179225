@@ -1,24 +1,24 @@
 <!-- ============ HEADER (custom animated SVG in /assets) ============ -->
 <p align="center">
-  <img width="100%" src="assets/header.svg" alt="Qursam Bibi: AI Developer, Full-Stack Engineer, 6x Hackathon Builder">
+  <img width="100%" src="assets/header.svg" alt="Qursam Bibi: AI Developer, Full-Stack Engineer, 10x Hackathon Builder">
 </p>
 
 <p align="center">
   <a href="https://github.com/QURSAM-70179225">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FFB547&center=true&vCenter=true&width=680&height=45&lines=I+turn+ideas+into+AI-powered+products+%F0%9F%A4%96;6+hackathons+%E2%9C%A6+1+built+completely+solo+%F0%9F%9B%B0%EF%B8%8F;FastAPI+%E2%9C%A6+React+%E2%9C%A6+Flutter+%E2%9C%A6+LLMs;Open+to+work+%E2%80%94+let's+build+something!+%E2%9C%A8" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FFB547&center=true&vCenter=true&width=680&height=45&lines=I+turn+ideas+into+AI-powered+products+%F0%9F%A4%96;10+hackathons+%E2%9C%A6+1+built+completely+solo+%F0%9F%9B%B0%EF%B8%8F;FastAPI+%E2%9C%A6+React+%E2%9C%A6+Flutter+%E2%9C%A6+LLMs;Open+to+work+%E2%80%94+let's+build+something!+%E2%9C%A8" alt="Typing intro">
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20work-ffb547?style=for-the-badge&labelColor=1a1206" alt="Open to work">
-  <img src="https://img.shields.io/badge/Hackathons-6-ff6f61?style=for-the-badge&labelColor=1a1206" alt="6 hackathons">
+  <img src="https://img.shields.io/badge/Hackathons-10-ff6f61?style=for-the-badge&labelColor=1a1206" alt="6 hackathons">
   <img src="https://img.shields.io/badge/CGPA-3.89-c3b1ff?style=for-the-badge&labelColor=1a1206" alt="CGPA 3.89">
     <img src="https://komarev.com/ghpvc/?username=QURSAM-70179225&style=for-the-badge&color=ffb547&label=Profile+views" alt="Profile views">
 </p>
 
 <p align="center">
   <a href="https://dreamverseai.netlify.app"><img src="https://img.shields.io/badge/🌌%20DreamVerse%20AI-Live%20demo-8b5cf6?style=for-the-badge" alt="DreamVerse AI"></a>
-  <a href="https://www.linkedin.com/in/qursam-bibi-b3309b320/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/qursam-bibi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:qursam21@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-06b6d4?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
 </p>
@@ -40,7 +40,7 @@ education:  BS Information Engineering Technology @ UOL
 focus:      [LLM apps, FastAPI microservices, React, Flutter]
 shipped:    DreamVerse AI  # live on Netlify
 status:     open_to_work   # internships · junior roles · freelance
-hackathons: 6           # Alibaba×Alkhidmat, UOL Hacktoberfest, 10Pearls,
+hackathons: 10          # Alibaba×Alkhidmat, UOL Hacktoberfest, 10Pearls,
             #             COLABS, NASTP×MLH, Riphah Computing Cup
 fun_fact:   built a whole disaster-response platform solo at a hackathon
 ```
@@ -49,7 +49,7 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 <td width="40%" valign="top">
 
 🚀 &nbsp;**Shipped** DreamVerse AI, a 3D world with an AI mentor<br><br>
-🏆 &nbsp;**6 hackathons**, from Alibaba Cloud to NASTP × MLH<br><br>
+🏆 &nbsp;**10 hackathons**, from Alibaba Cloud to NASA Space Apps<br><br>
 🏅 &nbsp;**Honhaar Scholar**, **Alkhidmat Fellow**, **Aspire Leaders Scholar**<br><br>
 🎤 &nbsp;Ran operations for **TEDx UOL** (500+ attendees)<br><br>
 💼 &nbsp;**Open to work**: available now
@@ -120,7 +120,11 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 | 👩‍💻 | **Women Tech Quest** | 10Pearls Lahore | **Smart Bill Analytics** |
 | 🤝 | **COLABS Hackathon** | COLABS | Participant |
 | 🚀 | **NASTP × MLH Hackathon** | NASTP · Major League Hacking | Participant |
-| 🏆 | **Computing Cup AI Hackathon** | Riphah International University | Participant |
+| 🏆 | **Riphah Computing Cup AI Hackathon** | Riphah International University | **2nd place / 40+ teams** — Brief-to-Tickets, dev tooling, data mining |
+| 🗂️ | **The Infinity Hack '26** | Infinity Wave × UOL | **3rd place** — NovaWorks CRM |
+| 💧 | **CleanTech Hackathon 2026** | LUMS LCE × OGDCL | **PaaniPulse** — co-founded |
+| 💸 | **PayPal AI Hackathon** | PayPal | SplitSync AI |
+| 🚀 | **NASA Space Apps Challenge** | NASA · global | Participant |
 
 ---
 
@@ -150,6 +154,10 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 
 | Project | What it does |
 |---|---|
+| [LLM Injection-Resilient Ticket Generator](https://github.com/QURSAM-70179225/jira-ticket-generating) | Turns briefs into Jira tickets with Python-verified quotes; red-teamed against prompt injection |
+| PaaniPulse | Voice-first smart irrigation for solar-pump farmers (co-founded) |
+| [NovaWorks CRM](https://github.com/QURSAM-70179225/Infinity-Hackathon) | Turns meeting transcripts into validated projects and tasks (3rd place) |
+| [SplitSync AI](https://github.com/QURSAM-70179225/split-sync-ai) | Splits group expenses from chat and receipts, settles via PayPal |
 | [Prompt Engineering Showcase](https://github.com/QURSAM-70179225/prompt-engineering-showcase) | Zero-shot, few-shot and chain-of-thought prompts across 10 use cases |
 | [AI Story & Content Generator](https://github.com/QURSAM-70179225/TechNova-ai-story-generator) | Turns LLM output into stories, blogs and poems |
 | [AI Text Summarizer](https://github.com/QURSAM-70179225/Novatech_ai-text-summarizer) | Real-time summarization with Hugging Face pipelines |
@@ -166,6 +174,7 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 
 | | Role | Organization | When |
 |:-:|---|---|---|
+| 🌱 | Co-Founder | PaaniPulse | Nov 2026 – Present |
 | 🎤 | Operations Team (part-time) | TEDx University of Lahore | Aug 2026 – Present |
 | 💚 | Fellow | Alkhidmat Foundation Pakistan | Aug – Oct 2026 |
 | 💚 | Intern | Alkhidmat Foundation Pakistan | Jul – Sep 2026 |
@@ -187,6 +196,8 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 
 | | |
 |:-:|---|
+| 🏆 | **2nd place — Riphah Computing Cup AI Hackathon** (40+ teams) *(Nov 2026)* |
+| 🏅 | **3rd place — The Infinity Hack '26**, Infinity Wave × UOL *(Nov 2026)* |
 | 🏅 | **Honhaar Scholarship**: a full merit scholarship *(Sept 2026)* |
 | 💚 | **Alkhidmat AI & Software Engineering Fellow** *(Aug – Oct 2026)* |
 | 🎤 | **TEDx University of Lahore, Operations Team**: 500+ attendees *(Aug 2026 – Present)* |
