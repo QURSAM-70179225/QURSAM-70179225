@@ -11,7 +11,7 @@ const PORTFOLIO = {
   cgpa: "3.89",
   location: "Lahore, Pakistan",
   github: "https://github.com/QURSAM-70179225",
-  linkedin: "https://www.linkedin.com/in/qursam-bibi-b3309b320/",
+  linkedin: "https://www.linkedin.com/in/qursam-bibi/",
 
   // Every hackathon you've taken part in (used for the hackathon count)
   hackathons: [
@@ -25,6 +25,10 @@ const PORTFOLIO = {
 
   // Scrolling highlights strip under the hero
   ticker: [
+    "🥈 2nd Place · RC3 Riphah Championship",
+    "🥉 3rd Place · The Infinity Hack '26",
+    "🛡️ Red-teamed an LLM against prompt injection",
+    "💧 Co-Founder · PaaniPulse",
     "🎓 3.89 CGPA",
     "🏅 Honhaar Merit Scholar",
     "☁️ Alibaba Cloud × Alkhidmat AI Hackathon",
@@ -48,9 +52,9 @@ const PORTFOLIO = {
   // Rotating titles in the hero typing animation
   roles: [
     "AI Developer",
+    "LLM Safety & Red-Teaming",
     "Full-Stack Engineer",
     "LLM Integration Builder",
-    "Flutter App Developer",
     "Hackathon Builder"
   ],
 
@@ -85,6 +89,9 @@ const PORTFOLIO = {
       category: ["hack", "ai"],
       event: "Riphah Computing Cup AI Hackathon · Nov 2026 · 2nd of 40+ teams",
       status: "Hackathon",
+      featured: true,
+      art: "🛡️",
+      tagline: "An LLM pipeline where Python, not the model, decides what is true — then red-teamed against prompt injection.",
       summary: "LLM pipeline that turns a client brief into Jira-style tickets and client questions, and never guesses what the brief does not say.",
       role: "Team Lead & Developer",
       problem: "Client briefs are vague, and AI tools that turn them into tickets tend to invent requirements nobody asked for.",
@@ -92,7 +99,7 @@ const PORTFOLIO = {
       highlights: [
         "Every ticket points back to the exact sentence it came from",
         "Python verification step checks each quote against the brief",
-        "Tested against prompt injection: injected instructions cut the questions raised from 10 to 5, while the Python checks flagged all 3 injected sentences",
+        "Red-teamed against prompt injection: across three runs no ticket was wrongly marked ready and nothing leaked; the Python checks flagged most injected lines, and the client questions dipped only slightly (16 to about 15)",
         "Streamlit web app with JSON, CSV and Markdown export"
       ],
       stack: ["Python", "Streamlit", "Groq", "LLM Validation"],
@@ -152,6 +159,65 @@ const PORTFOLIO = {
       ],
       stack: ["Python", "MinHash", "LSH", "Google Colab"],
       links: { github: "https://github.com/QURSAM-70179225/Similar_File_Detection" }
+    },
+    {
+      id: "paanipulse",
+      title: "PaaniPulse",
+      category: ["ai"],
+      event: "Co-Founder · CleanTech Hackathon 2026 (LUMS × OGDCL)",
+      status: "In Progress",
+      featured: true,
+      art: "💧",
+      tagline: "Voice-first smart irrigation that tells solar-pump farmers, each morning, whether to run the pump.",
+      summary: "A co-founded startup that advises solar-pump farmers by voice (Urdu, Punjabi, English) whether to irrigate today, with safe remote pump control.",
+      role: "Co-Founder",
+      problem: "Once solar panels are paid for, pumping is free and unmetered, so farmers over-irrigate — wasting water and lowering the water table.",
+      solution: "A daily voice advisory plus a GSM-SIM soil probe and pump box, with remote start/stop guarded by a safety check and an automatic stop when time is up or the soil is already wet.",
+      highlights: [
+        "Shaped through mentoring at the LUMS CleanTech Hackathon (LCE × OGDCL)",
+        "Safety check before any remote pump start; auto-stop when soil is wet",
+        "Voice-first, picture-based design for farmers who cannot read",
+        "Preparing a field pilot and first installer partners"
+      ],
+      stack: ["Python", "LLMs", "Voice", "GSM/IoT"],
+      links: {}
+    },
+    {
+      id: "novaworks",
+      title: "NovaWorks CRM",
+      category: ["ai", "hack", "web"],
+      event: "The Infinity Hack '26 · 3rd Place (team of 4)",
+      status: "Hackathon",
+      featured: true,
+      art: "🗂️",
+      tagline: "Paste a meeting transcript; get validated projects and tasks with owners, deadlines and estimates.",
+      summary: "An AI project manager that turns a planning-meeting transcript into validated projects and tasks, built in 3 hours and placed 3rd.",
+      role: "Team Lead",
+      problem: "Decisions made in planning meetings are lost or turned into tasks by hand.",
+      solution: "The AI reads the transcript, keeps only the final decisions, and builds projects and tasks with owners, deadlines and estimated hours — validating every result before an all-or-nothing save.",
+      highlights: [
+        "Led a 4-person team to 3rd place at The Infinity Hack '26",
+        "Server-enforced role-based access and workload warnings",
+        "Owned integration, testing, deployment and the live demo",
+        "Installable as a PWA"
+      ],
+      stack: ["React", "Node.js", "LLMs", "PWA"],
+      links: { github: "https://github.com/QURSAM-70179225/Infinity-Hackathon", demo: "https://infinity-hack-plum.vercel.app" }
+    },
+    {
+      id: "splitsync",
+      title: "SplitSync AI",
+      category: ["ai", "web"],
+      event: "PayPal AI Hackathon · 2026",
+      status: "Hackathon",
+      art: "💸",
+      summary: "Splits group expenses from chat messages and receipt photos, then settles the payments.",
+      role: "Developer",
+      problem: "Splitting shared expenses by hand is tedious and error-prone.",
+      solution: "AI turns messages and receipt photos into exact splits, a Settle-Up agent plans the payments, and PayPal settles them.",
+      highlights: ["Chat- and receipt-driven expense splitting", "Settle-Up payment agent", "PayPal settlement"],
+      stack: ["Python", "LLMs", "PayPal API"],
+      links: { github: "https://github.com/QURSAM-70179225/split-sync-ai", demo: "https://split-sync-ai.onrender.com" }
     },
     {
       id: "safepath",
@@ -372,6 +438,8 @@ const PORTFOLIO = {
   ],
 
   experience: [
+    { date: "Nov 2026 – Present", title: "Co-Founder", org: "PaaniPulse", type: "Startup", icon: "fa-seedling",
+      points: ["Co-founded a voice-first smart-irrigation service for solar-pump farmers; designed safety checks for remote pump control"] },
     { date: "Aug 2026 – Present", title: "Operations Team", org: "TEDx University of Lahore", type: "Part-time · On-site", icon: "fa-microphone-alt",
       points: ["Event logistics, attendee management and venue execution for 500+ attendees"] },
     { date: "Aug 2026 – Oct 2026", title: "Fellow", org: "Alkhidmat Foundation Pakistan", type: "Fellowship · On-site", icon: "fa-laptop-code",
@@ -393,6 +461,8 @@ const PORTFOLIO = {
       text: "Led a two-person team across four AI and data tasks: brief-to-tickets, developer tooling, association rule mining and near-duplicate detection." },
     { icon: "fa-file-alt", color: "cyan", date: "In progress · 2026", title: "Research Paper (IEEE format)", org: "The University of Lahore",
       text: "AI-Assisted Generation, Validation, and Accessibility Compliance of Engineering Data Visualizations. To be submitted for publication." },
+    { icon: "fa-medal", color: "green", date: "Nov 2026", title: "3rd Place — The Infinity Hack '26", org: "Infinity Wave × The University of Lahore",
+      text: "Led a team of four to build NovaWorks CRM, an AI that turns meeting transcripts into validated projects and tasks." },
     { icon: "fa-award", color: "gold", date: "Sept 2026", title: "Honhaar Scholarship Recipient", org: "Merit award · BS Information Engineering Technology",
       text: "Full merit-based scholarship for top academic performance in Information Engineering Technology." },
     { icon: "fa-laptop-code", color: "green", date: "Jul – Oct 2026", title: "Alkhidmat Fellowship & Internship", org: "Alkhidmat Foundation",
