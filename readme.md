@@ -60,6 +60,16 @@ fun_fact:   built a whole disaster-response platform solo at a hackathon
 
 ---
 
+## 🆕 Latest work
+
+- 🥈 **2nd place — Riphah Computing Cup AI Hackathon** (led a 2-person team, 40+ teams)
+- 🛡️ **[LLM Injection-Resilient Ticket Generator](https://github.com/QURSAM-70179225/jira-ticket-generating)** — an LLM pipeline where **Python verifies every output**, then **red-teamed against prompt injection** (results published)
+- 💧 **Co-Founded PaaniPulse** — a voice-first smart-irrigation startup for solar-pump farmers (CleanTech Hackathon 2026, LUMS × OGDCL)
+- 🗂️ **3rd place — The Infinity Hack '26** — **NovaWorks CRM**, built in 3 hours
+- 🚀 **NASA Space Apps Challenge**  ·  💸 **PayPal AI Hackathon** (SplitSync AI)
+
+---
+
 ## ⚡ Skills
 
 <h3 align="center">💻 Languages</h3>
